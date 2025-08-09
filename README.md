@@ -93,13 +93,6 @@ cd MooHub
 
 ---
 
-## 🙋‍♂️ Author
-
-- **Kavishnu**
-- GitHub:(https://github.com/Kavishnu-G/MooHub)
-
----
-
 ## 📜 License
 
 This project is licensed under the MIT License. Feel free to use, modify, and distribute.
